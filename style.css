@@ -1,0 +1,149 @@
+/* 整體 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 20px;
+
+
+    display: flex;
+    gap: 20px;
+}
+
+/* 左右排版 */
+#input_area {
+    width: 50%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* 每個區塊 */
+#input_area > div {
+    background: #ffffff;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* 區塊標題（用第一個 label 當標題） */
+#input_area > div label:first-child {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* label */
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* input / select / textarea */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.2s;
+}
+
+/* focus效果 */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(74,144,226,0.2);
+}
+
+/* textarea */
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* 區塊顏色區分（可選） */
+#category_role { border-left: 5px solid #4a90e2; }
+#account { border-left: 5px solid #27ae60; }
+#name { border-left: 5px solid #9b59b6; }
+#personal_info { border-left: 5px solid #f39c12; }
+#device { border-left: 5px solid #16a085; }
+#recovery { border-left: 5px solid #e67e22; }
+#google_info { border-left: 5px solid #db4437; }
+#fb_info { border-left: 5px solid #4267B2; }
+#twitter_info { border-left: 5px solid #1DA1F2; }
+#chatgpt_info { border-left: 5px solid #10a37f; }
+#notes_section { border-left: 5px solid #7f8c8d; }
+
+
+
+/* 讓大區塊自動跨欄 */
+#google_info,
+#fb_info,
+#notes_section {
+    grid-column: span 2;
+}
+
+
+/* display_area */
+#display_area {
+    width: 50%;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    background: #f9fafc;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+
+
+.card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* 按鈕 */
+#send_btn,
+#reset_btn {
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+    user-select: none;
+}
+
+/* 傳送按鈕 */
+#send_btn {
+    background: #4a90e2;
+
+}
+#send_btn:hover {
+    background: #357abd;
+}
+
+/* 重設按鈕 */
+#reset_btn {
+    background: #e74c3c;
+
+}
+#reset_btn:hover {
+    background: #c0392b;
+}

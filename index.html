@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Account Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="input_area">
+        <div id="category_role">
+            <label>類別與角色</label>
+            <label>類別</label>
+            <input id="category" autocomplete="off">
+            <label>角色</label>
+            <select id="role">
+                <option value="">請選擇</option>
+                <option value="admin">管理者</option>
+                <option value="member">一般成員</option>
+            </select>
+        </div>
+
+        <div id="account">
+            <label>帳號</label>
+            <label>電子郵件</label>
+            <input id="email" type="email" autocomplete="off">
+            <label>密碼</label>
+            <input id="password" autocomplete="off">
+        </div>
+
+        <div id="name">
+            <label>姓名</label>
+            <label>姓氏</label>
+            <input id="last_name" autocomplete="off">
+            <label>名字</label>
+            <input id="first_name" autocomplete="off">
+        </div>
+
+        <div id="personal_info">
+            <label>個人資訊</label>
+            <label>生日</label>
+            <input id="birthday" type="date" autocomplete="off">
+            <label>性別</label>
+            <select id="gender">
+                <option value="">請選擇</option>
+                <option value="male">男</option>
+                <option value="female">女</option>
+                <option value="other">其他</option>
+            </select>
+        </div>
+
+        <div id="device">
+            <label>創建裝置</label>
+            <label>裝置</label>
+            <select id="created_device">
+                <option value="">請選擇</option>
+                <option value="sony_xperia_10_iii">Sony Xperia 10 III</option>
+                <option value="asus_fx504gm">ASUS TUF GAMING FX504GM_FX80GM</option>
+                <option value="iphone_15">Apple iPhone 15</option>
+                <option value="ipad_10th">Apple iPad (10.9-inch, 10th generation)</option>
+                <option value="zenpad_z8s">Asus ZenPad Z8s</option>
+                <option value="asus_x550md">ASUS X550MD</option>
+            </select>
+        </div>
+
+        <div id="recovery">
+            <label>備援</label>
+            <label>備援電子郵件</label>
+            <input id="recovery_email" type="email" autocomplete="off">
+            <label>備援聯絡人</label>
+            <input id="recovery_contact" type="email" autocomplete="off">
+        </div>
+
+        <div id="google_info">
+            <label>Google 相關</label>
+            <label>Google 帳號狀態</label>
+            <select id="google_status">
+                <option value="active">正常</option>
+                <option value="restricted">限制</option>
+                <option value="disabled">停用</option>
+            </select>
+            <label>上次使用 Google 日期</label>
+            <input id="last_used_google" type="date" autocomplete="off">
+        </div>
+
+        <div id="fb_info">
+            <label>FB 相關</label>
+            <label>FB ID</label>
+            <input id="fb_id" autocomplete="off">
+            <label>FB PIN</label>
+            <input id="fb_pin" autocomplete="off">
+            <label>FB 隱私設定</label>
+            <select id="fb_privacy">
+                <option value="">請選擇</option>
+                <option value="completed">已完成</option>
+                <option value="pending">尚未完成</option>
+            </select>
+            <label>FB 帳號狀態</label>
+            <select id="fb_status">
+                <option value="active">正常</option>
+                <option value="verified">已認證</option>
+                <option value="banned">被封</option>
+                <option value="banned_again">二次被封</option>
+                <option value="permanently_disabled">永久停用</option>
+            </select>
+            <label>上次使用 FB 日期</label>
+            <input id="last_used_fb" type="date" autocomplete="off">
+        </div>
+
+        <div id="twitter_info">
+            <label>Twitter 相關</label>
+            <label>Twitter ID</label>
+            <input id="twitter_id" autocomplete="off">
+            <label>Grok 有無</label>
+            <select id="has_grok">
+                <option value="">請選擇</option>
+                <option value="true">有</option>
+                <option value="false">沒有</option>
+            </select>
+        </div>
+
+        <div id="chatgpt_info">
+            <label>ChatGPT 相關</label>
+            <label>ChatGPT 有無</label>
+            <select id="has_chatgpt">
+                <option value="">請選擇</option>
+                <option value="true">有</option>
+                <option value="false">沒有</option>
+            </select>
+        </div>
+
+        <div id="notes_section">
+            <label>備註區域</label>
+            <label>備註</label>
+            <textarea id="notes" autocomplete="off"></textarea>
+        </div>
+
+        <div id="send_btn">傳送</div>
+        <div id="reset_btn">重設</div>
+    </div>
+
+    <div id="display_area">
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
